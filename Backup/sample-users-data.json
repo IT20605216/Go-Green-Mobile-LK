@@ -1,0 +1,35 @@
+[
+  {
+    "id": "user1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "is_available": true,
+    "address": {
+      "latitude": 6.9271,
+      "longitude": 79.8612
+    },
+    "assigned_tasks": []
+  },
+  {
+    "id": "user2",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "is_available": true,
+    "address": {
+      "latitude": 7.2906,
+      "longitude": 80.6387
+    },
+    "assigned_tasks": []
+  },
+  {
+    "id": "user3",
+    "name": "Bob Johnson",
+    "email": "bob@example.com",
+    "is_available": false,
+    "address": {
+      "latitude": 6.0174,
+      "longitude": 80.2489
+    },
+    "assigned_tasks": []
+  }
+]

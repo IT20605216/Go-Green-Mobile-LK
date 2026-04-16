@@ -1,0 +1,64 @@
+{
+  "project_info": {
+    "project_number": "680494499310",
+    "firebase_url": "https://project-gogreen-default-rtdb.firebaseio.com",
+    "project_id": "project-gogreen",
+    "storage_bucket": "project-gogreen.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680494499310:android:07c47bcfc4796f94a03aff",
+        "android_client_info": {
+          "package_name": "com.example.gogreen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "680494499310-3i8dkc4uiuj9pihh2l1ms0elsfilatro.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gogreen",
+            "certificate_hash": "9afe8028b58936093751cce81d2a8d194ca513c7"
+          }
+        },
+        {
+          "client_id": "680494499310-dsuia4hrfblj3qomu1cqt6vks7l5leir.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gogreen",
+            "certificate_hash": "7bd847732a8abee5ce90ccb5a6d5d97d5f9ae52d"
+          }
+        },
+        {
+          "client_id": "680494499310-hjfo0pbrej9kgkcdbl9g8dkrcsk77h18.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gogreen",
+            "certificate_hash": "7079863e9d4c1ba4925c05145c2c2032dfe25dfe"
+          }
+        },
+        {
+          "client_id": "680494499310-6mjhskhugfotf49jrq7lpu11r8gqtjgr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGMj8lCwwU6Bl9SNsd4RbuKFvv-GG5DQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "680494499310-6mjhskhugfotf49jrq7lpu11r8gqtjgr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

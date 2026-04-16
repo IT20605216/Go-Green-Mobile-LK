@@ -1,0 +1,64 @@
+{
+  "tasks": {
+    "task1": {
+      "id": "task1",
+      "title": "Clean Galle Face Green",
+      "description": "Remove litter and plastic waste from the beach area",
+      "location": {
+        "latitude": 6.9271,
+        "longitude": 79.8451
+      },
+      "status": "pending",
+      "createdAt": "2024-09-05T10:00:00Z",
+      "estimatedDuration": 120
+    },
+    "task2": {
+      "id": "task2",
+      "title": "Cleanup Beira Lake",
+      "description": "Remove floating debris and clean the lake shores",
+      "location": {
+        "latitude": 6.9271,
+        "longitude": 79.8562
+      },
+      "status": "pending",
+      "createdAt": "2024-09-05T11:00:00Z",
+      "estimatedDuration": 180
+    },
+    "task3": {
+      "id": "task3",
+      "title": "Kandy City Center Cleanup",
+      "description": "General litter pickup around the city center",
+      "location": {
+        "latitude": 7.2906,
+        "longitude": 80.6337
+      },
+      "status": "pending",
+      "createdAt": "2024-09-05T12:00:00Z",
+      "estimatedDuration": 90
+    },
+    "task4": {
+      "id": "task4",
+      "title": "Unawatuna Beach Cleanup",
+      "description": "Remove plastic waste and debris from the beach",
+      "location": {
+        "latitude": 6.0174,
+        "longitude": 80.2489
+      },
+      "status": "pending",
+      "createdAt": "2024-09-05T13:00:00Z",
+      "estimatedDuration": 150
+    },
+    "task5": {
+      "id": "task5",
+      "title": "Sigiriya Surroundings Cleanup",
+      "description": "Clean the areas around Sigiriya Rock Fortress",
+      "location": {
+        "latitude": 7.9570,
+        "longitude": 80.7603
+      },
+      "status": "pending",
+      "createdAt": "2024-09-05T14:00:00Z",
+      "estimatedDuration": 120
+    }
+  }
+}
